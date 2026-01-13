@@ -12,7 +12,7 @@ variables:
 
   environment:
     description: "Deployment environment (dev, staging, prod)"
-    default: "dev"
+    default: "prod"
 
   service_principal_name:
     description: "Service principal for production deployment"
